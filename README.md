@@ -6,7 +6,7 @@
 ![status](https://img.shields.io/badge/status-benchmark--proven-brightgreen)
 ![effort](https://img.shields.io/badge/effort-low%E2%80%A6max%20(5%20tiers)-green)
 ![telemetry](https://img.shields.io/badge/telemetry-100%25%20local-green)
-![license](https://img.shields.io/badge/license-MIT-lightgrey)
+![license](https://img.shields.io/badge/license-MITNC--1.0-lightgrey)
 
 > Spend the reasoning each subtask deserves — no more, no less.
 
@@ -173,4 +173,4 @@ Pattern provenance: `docs/research/03-pattern-mining.md`.
 
 ## License
 
-MIT.
+[MITNC-1.0](LICENSE).
